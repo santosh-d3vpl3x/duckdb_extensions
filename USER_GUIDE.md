@@ -5,7 +5,7 @@ This repository publishes the official DuckDB extensions as Python wheels so the
 
 ## Prerequisites
 - Python 3.11 or newer
-- DuckDB 2.0.0 (installed automatically as a package dependency)
+- DuckDB 2.0.1 (installed automatically as a package dependency)
 - `pip`, `uv`, or another PEP 517 compatible installer
 
 The published wheels already include the compiled DuckDB extension files, so no extra network access is required beyond downloading the packages themselves.
