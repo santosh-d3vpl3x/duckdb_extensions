@@ -19,7 +19,7 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
 ]
 dependencies = [
-    "duckdb==2.0.0",
+    "duckdb==2.0.1",
 ]
 
 dynamic = ["version"]

@@ -58,13 +58,13 @@ pip installable DuckDB core extensions, so you don't have to leave your Python e
 - `osx_amd64`
 - `windows_amd64`
 
-Compatible with `duckdb==2.0.0` (Python 3.11+).
+Compatible with `duckdb==2.0.1` (Python 3.11+).
 
-Platform exceptions: `lance` and `ui` have no Intel macOS artifacts; `vortex` has neither Intel macOS nor Windows artifacts for DuckDB 2.0.0.
+For DuckDB 2.0.1, `delta`, `lance`, `ui`, `unity_catalog`, and `vortex` have no Intel macOS artifacts.
 
 See the [DuckDB 2.0.0 investigation](docs/duckdb-2.0.0-investigation.md) for compatibility findings and validation.
 
-The core `legacy_parser` extension is included. The documented `sirius` extension is marked “coming soon” upstream and is not packaged.
+The core `legacy_parser` extension is included. Sirius is available from DuckDB starting with 2.0.1. See the [DuckDB 2.0.1 release announcement](https://duckdb.org/2026/11/20/announcing-duckdb-201.html).
 
 ## Project scope
 This repository deliberately packages DuckDB core extensions.
